@@ -1,40 +1,36 @@
-# China Wholesale Markets Guide (2026) — Bilingual Open Directory
+# China Wholesale Markets Guide (2026) — Verified Apparel, Bags, Shoes & Jewelry Directory
 
-> **Open-source field reference for independent boutique buyers, DTC/Shopify founders, and wholesale sourcing teams.**  
-> Maintained with updated floor maps, real stall photos, and bilingual guides at **[dangkou.cc (English)](https://dangkou.cc/en/)** | **[档口网 (中文版)](https://dangkou.cc/zh/)**.
+Open field reference for international retail buyers, Shopify/boutique owners, and sourcing teams navigating **88 major Chinese wholesale markets** across Guangzhou, Shenzhen, Hangzhou, Changshu, Huzhou (Zhili), Dongguan, Putian, and Yiwu.
 
----
+## Core Bilingual Sourcing Directories
 
-## Quick Reference Matrix (2026)
+- **English & Bilingual Global Directory (Dangkou.cc):** [https://dangkou.cc/en/](https://dangkou.cc/en/)
+  - [6,000+ Verified Stall Pages & 88 Market Hubs (EN)](https://dangkou.cc/en/stalls/)
+  - [Category & Sourcing Finder (EN)](https://dangkou.cc/en/find/)
+  - [Global Buyer RFQ Board (EN)](https://dangkou.cc/en/rfq/)
+  - [Chinese Bilingual Portal (档口网)](https://dangkou.cc/)
+- **Domestic Chinese Wholesale Market Encyclopedia (跑货源网):** [https://paohuoyuan.com/](https://paohuoyuan.com/)
+  - [全国 88 大批发市场总览](https://paohuoyuan.com/markets/)
+  - [21,000+ 一手档口清单检索](https://paohuoyuan.com/search/)
+  - [2026 批发市场拿货与防坑攻略](https://paohuoyuan.com/articles/)
 
-| City | Market Hub | Core Category | Local Hours | Typical MOQ | Full Guide |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Guangzhou** | **Shisanhang (New China Bldg)** | Mid-to-high womenswear | 06:30 – 13:00 | 5–10 pcs | [EN](https://dangkou.cc/en/a/shisanhang-opening-hours-2026/) · [ZH](https://dangkou.cc/zh/a/shisanhang-opening-hours-2026/) |
-| **Guangzhou** | **Shahe (Wanjia / Jinma)** | High-volume fast fashion | 05:00 – 11:30 | 5–10 pcs | [EN](https://dangkou.cc/en/a/guangzhou-shahe-wholesale-market-guide-2026/) · [ZH](https://dangkou.cc/zh/a/guangzhou-shahe-wholesale-market-guide-2026/) |
-| **Guangzhou** | **Zhonggang Leather City** | Original full-grain leather bags | 09:30 – 18:00 | 3–5 pcs / OEM | [EN](https://dangkou.cc/en/a/guangzhou-zhonggang-leather-city-wholesale-guide-2026/) · [ZH](https://dangkou.cc/zh/a/guangzhou-zhonggang-leather-city-wholesale-guide-2026/) |
-| **Guangzhou** | **Zhanxi Watch Markets** | Watches & components | 09:30 – 17:00 | Sample / OEM | [EN](https://dangkou.cc/en/a/guangzhou-zhanxi-watch-wholesale-market-guide-2026/) · [ZH](https://dangkou.cc/zh/a/guangzhou-zhanxi-watch-wholesale-market-guide-2026/) |
-| **Shenzhen** | **Nanyou Womenswear** | Silk, boutique & designer wear | 10:30 – 19:00 | 1 set / 3–5 mixed | [EN](https://dangkou.cc/en/a/shenzhen-nanyou-original-boutique-dresses-factory-2026/) · [ZH](https://dangkou.cc/zh/a/shenzhen-nanyou-original-boutique-dresses-factory-2026/) |
-| **Shenzhen** | **Shuibei Jewelry Hub** | 18K gold, 925 silver, gemstones | 10:00 – 19:00 | Low MOQ / custom | [EN](https://dangkou.cc/en/a/shenzhen-shuibei-18k-silver-gemstone-jewelry-factory-2026/) · [ZH](https://dangkou.cc/zh/a/shenzhen-shuibei-18k-silver-gemstone-jewelry-factory-2026/) |
-| **Hangzhou** | **Sijiqing / New Yifa / Xinzhongzhou** | Designer womenswear & knitwear | 06:30 – 17:00 | 3–5 pcs | [EN](https://dangkou.cc/en/a/hangzhou-xinyifa-xinzhongzhou-womenswear-guide-2026/) · [ZH](https://dangkou.cc/zh/a/hangzhou-xinyifa-xinzhongzhou-womenswear-guide-2026/) |
-| **Dongguan** | **Dalang & Export Factories** | Knitwear & apparel OEM/ODM | 09:00 – 18:00 | 100–300 OEM | [EN](https://dangkou.cc/en/a/dongguan-foreign-trade-original-factory-sourcing-2026/) · [ZH](https://dangkou.cc/zh/a/dongguan-foreign-trade-original-factory-sourcing-2026/) |
-| **Putian / GZ** | **Footwear Supply Chain** | OEM sneakers & fashion shoes | 09:00 – 18:00 | 1 carton / 300 OEM | [EN](https://dangkou.cc/en/a/putian-shoes-guide-overseas-buyers/) · [ZH](https://dangkou.cc/zh/a/putian-shoes-guide-overseas-buyers/) |
+## Flagship 2026 Sourcing Field Guides
 
----
+| Topic | English Guide | Chinese Reference |
+|---|---|---|
+| Supplier Verification (15-Min Checklist) | [How to Verify a Chinese Wholesale Supplier (2026)](https://dangkou.cc/en/articles/how-to-verify-chinese-wholesale-supplier-checklist-2026/) | [15分钟验证一手档口核验清单](https://dangkou.cc/zh/articles/how-to-verify-chinese-wholesale-supplier-checklist-2026/) |
+| Online Platforms vs. Direct Stalls | [China Online Clothing Wholesale Platforms (2026)](https://dangkou.cc/en/articles/china-online-clothing-wholesale-platforms-guide-2026/) | [1688/微商相册/一手档口对比指南](https://paohuoyuan.com/article/beyond-1688-top-sourcing-channels-2026.html) |
+| 5-Day Guangzhou & Shenzhen Itinerary | [Guangzhou Wholesale Markets 5-Day Itinerary (2026)](https://dangkou.cc/en/articles/guangzhou-wholesale-markets-5-day-itinerary-foreign-buyers-2026/) | [广州十三行拿货全攻略](https://paohuoyuan.com/article/guangzhou-shisanhang-2026-guide.html) |
+| 12 Verified Apparel Manufacturing Hubs | [China Clothing Wholesale Suppliers List (2026)](https://dangkou.cc/en/articles/china-clothing-wholesale-suppliers-verified-directory-2026/) | [全国88大市场营业时间与旺季日历](https://paohuoyuan.com/article/china-wholesale-markets-calendar-2026.html) |
+| Guangzhou Shisanhang Womenswear | [Shisanhang Market Directory](https://dangkou.cc/en/stalls/shisanhang/) | [十三行档口名单](https://paohuoyuan.com/market/shisanhang/) |
+| Shenzhen Nanyou Boutique Womenswear | [Nanyou High-End Womenswear](https://dangkou.cc/en/stalls/nanyou-premium-womenswear/) | [南油高端女装档口](https://paohuoyuan.com/market/nanyou-premium-womenswear/) |
+| Hangzhou Yifa & Sijiqing Apparel | [Hangzhou Yifa Fashion City](https://dangkou.cc/en/stalls/yifa-fashion-city/) | [杭州意法服饰城档口](https://paohuoyuan.com/market/yifa-fashion-city/) |
+| Guangzhou Baiyun Leather & Bags | [Baiyun Leather City Hub](https://dangkou.cc/en/stalls/baiyun-leather-city/) | [白云皮具城档口名单](https://paohuoyuan.com/market/baiyun-leather-city/) |
+| Shenzhen Shuibei Jewelry | [Shuibei Jewelry Hub](https://dangkou.cc/en/stalls/shuibei-jewelry/) | [水贝珠宝档口名单](https://paohuoyuan.com/market/shuibei-jewelry/) |
+| Changshu Outerwear & Down Jackets | [Changshu Foreign Trade Village](https://dangkou.cc/en/stalls/changshu-foreign-trade-village/) | [常熟外贸村档口](https://paohuoyuan.com/market/changshu-foreign-trade-village/) |
 
-## Repository Contents
-
-- [`data/markets_2026.json`](data/markets_2026.json) — Machine-readable JSON dataset of major China wholesale hubs, opening hours, subway access, and guide URLs.
-- [`markets/guangzhou-apparel.md`](markets/guangzhou-apparel.md) — Shisanhang vs. Shahe vs. UUS & apM field comparison.
-- [`markets/guangzhou-leather-bags.md`](markets/guangzhou-leather-bags.md) — Zhonggang vs. Baiyun leather handbag sourcing & QC checklist.
-- [`markets/shenzhen-nanyou-womenswear.md`](markets/shenzhen-nanyou-womenswear.md) — Nanyou building directory (101–111, Jinhui, Feima, Tianhong).
-- [`markets/hangzhou-sijiqing-yifa.md`](markets/hangzhou-sijiqing-yifa.md) — Hangzhou Sijiqing, New Yifa & Xinzhongzhou sourcing guide.
-- [`markets/shenzhen-shuibei-jewelry-zhanxi-watches.md`](markets/shenzhen-shuibei-jewelry-zhanxi-watches.md) — Shuibei jewelry pricing (*gongfei*) & Zhanxi watch market rules.
-- [`markets/footwear-putian-guangzhou.md`](markets/footwear-putian-guangzhou.md) — Trademark-compliant footwear sourcing & DDP shipping notes.
-
-## 4-Step First-Hand Factory Vetting Heuristics
-1. **SKU Count & Category Purity:** Real factories typically maintain under 3,500 SKUs in a single category rather than 30,000 mixed items.
-2. **Background Consistency:** Check the last 20 catalog photos for consistent racks, tables, lighting, and models.
-3. **Technical Latency:** Ask fabric GSM / fiber blend and custom woven-label MOQ—direct workshops answer immediately.
-4. **Separate Sourcing & Logistics:** Consolidate stall purchases via a local Guangzhou/Shenzhen freight forwarder using DDP shipping.
-
-See the full illustrated Chinese & English market directory at **[https://dangkou.cc/](https://dangkou.cc/)**.
+## RSS & Structured Feeds
+- English RSS: 
+- Chinese RSS (Dangkou): 
+- Chinese RSS (Paohuoyuan): 
+- AI/LLM Reference:  & 
