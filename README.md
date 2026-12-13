@@ -30,7 +30,7 @@ Open field reference for international retail buyers, Shopify/boutique owners, a
 | Changshu Outerwear & Down Jackets | [Changshu Foreign Trade Village](https://dangkou.cc/en/stalls/changshu-foreign-trade-village/) | [常熟外贸村档口](https://paohuoyuan.com/market/changshu-foreign-trade-village/) |
 
 ## RSS & Structured Feeds
-- English RSS: 
-- Chinese RSS (Dangkou): 
-- Chinese RSS (Paohuoyuan): 
-- AI/LLM Reference:  & 
+- English RSS: https://dangkou.cc/en/feed.xml
+- Chinese RSS (Dangkou): https://dangkou.cc/zh/feed.xml
+- Chinese RSS (Paohuoyuan): https://paohuoyuan.com/feed.xml
+- AI/LLM Reference: https://dangkou.cc/llms.txt & https://paohuoyuan.com/llms.txt
